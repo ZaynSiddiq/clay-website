@@ -86,11 +86,28 @@ function animate(details, open) {
   setTimeout(finish, DURATION + 50);
 }
 
+// While a section above collapses, scroll with it so the clicked heading stays put
+function holdInPlace(el) {
+  const start = el.getBoundingClientRect().top;
+  const until = performance.now() + DURATION + 50;
+  const step = () => {
+    const shift = el.getBoundingClientRect().top - start;
+    if (shift) window.scrollBy({ top: shift, behavior: "instant" });
+    if (performance.now() < until) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
 function openOnly(target) {
+  let closingAbove = false;
   for (const details of accordions) {
-    if (details !== target && details.open && !isClosing(details)) animate(details, false);
+    if (details !== target && details.open && !isClosing(details)) {
+      closingAbove ||= accordions.indexOf(details) < accordions.indexOf(target);
+      animate(details, false);
+    }
   }
   if (!target.open || isClosing(target)) animate(target, true);
+  if (closingAbove && !reduceMotion.matches) holdInPlace(target);
 }
 
 for (const details of accordions) {

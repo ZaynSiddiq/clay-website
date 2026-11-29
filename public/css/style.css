@@ -25,6 +25,8 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  /* main.js keeps the clicked accordion in place; the browser's own anchoring would double it */
+  overflow-anchor: none;
 }
 
 body {
@@ -1017,6 +1019,9 @@ main:focus {
 
 .acc-body {
   overflow: hidden;
+}
+
+.acc-inner {
   padding: 8px 24px 32px 96px;
 }
 
@@ -1088,7 +1093,7 @@ main:focus {
     height: 30px;
   }
 
-  .acc-body {
+  .acc-inner {
     padding: 0 16px 24px;
   }
 }
