@@ -1,0 +1,8 @@
+<section class="split{{#if reverse}} reverse{{/if}}{{#if tint}} tint{{/if}}"{{#if id}} id="{{id}}"{{/if}}>
+  <div class="split-photo">
+    <img src="img/{{image}}" alt="{{alt}}" loading="lazy" style="object-position: {{pos}}">
+  </div>
+  <div class="split-copy">
+    {{slot}}
+  </div>
+</section>

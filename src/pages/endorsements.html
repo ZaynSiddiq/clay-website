@@ -1,0 +1,13 @@
+<include src="layout" title="Endorsements" description="I am proud to be endorsed by the following organizations.">
+  <include src="page-title" heading="I am proud to be endorsed by the following organizations" />
+  <section class="wrap endorsements">
+    <ul class="logo-grid">
+      {{#each site.endorsements}}
+      <li class="logo-card">
+        <img src="{{logo}}" alt="" loading="lazy">
+        <span class="logo-name">{{name}}</span>
+      </li>
+      {{/each}}
+    </ul>
+  </section>
+</include>

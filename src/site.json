@@ -1,0 +1,71 @@
+{
+  "url": "https://clayfor46.com",
+  "siteName": "Angela Clay for Alderman | 46th Ward Chicago",
+  "description": "The official campaign website for Chicago’s 46th Ward Alderwoman Angela Clay. Explore her impact, priorities, record of service, and ways to get involved.",
+  "socialImage": "img/social-share.jpg",
+  "socialImageAlt": "Alderwoman Angela Clay standing outdoors beside text reading, Neighbors for Angela Clay, Powered by the People.",
+  "logo": "img/logo-blue.png",
+  "donateUrl": "https://secure.actblue.com/donate/neighbors-for-angela-clay",
+  "volunteerFormUrl": "https://forms.gle/9RA6AXG3bRirA7Gx8",
+  "copyright": "Copyright © 2026 - Angela Clay for the 46th Ward",
+  "menu": [
+    {
+      "label": "Meet Angela",
+      "children": [
+        { "href": "meet-angela", "label": "Meet Angela" },
+        { "href": "priorities", "label": "Angela's Priorities" },
+        { "href": "neighborhood-wins", "label": "Neighborhood Wins" }
+      ]
+    },
+    { "href": "endorsements", "label": "Endorsements" },
+    { "href": "events", "label": "Events" },
+    { "href": "volunteer", "label": "Volunteer" }
+  ],
+  "footerColumns": [
+    {
+      "label": "Meet Angela",
+      "links": [
+        { "href": "meet-angela", "label": "Meet Angela" },
+        { "href": "priorities", "label": "Angela's Priorities" },
+        { "href": "neighborhood-wins", "label": "Neighborhood Wins" },
+        { "href": "endorsements", "label": "Endorsements" }
+      ]
+    },
+    {
+      "label": "Get Involved",
+      "links": [
+        { "href": "volunteer", "label": "Volunteer" },
+        { "href": "events", "label": "Events" },
+        { "href": "https://secure.actblue.com/donate/neighbors-for-angela-clay", "label": "Donate" }
+      ]
+    }
+  ],
+  "social": [
+    { "label": "Facebook", "url": "https://www.facebook.com/ClayFor46", "icon": "facebook" }
+  ],
+  "donateAmounts": [
+    { "amount": "10" },
+    { "amount": "25" },
+    { "amount": "50" },
+    { "amount": "100" },
+    { "amount": "250" }
+  ],
+  "volunteerRoles": [
+    { "label": "Knock Doors" },
+    { "label": "Support Events" },
+    { "label": "Host a Gathering" },
+    { "label": "Make Calls" },
+    { "label": "Collect Signatures" },
+    { "label": "Send Texts" }
+  ],
+  "endorsements": [
+    { "name": "Chicago DSA", "logo": "img/endorsements/chicago-dsa.png" },
+    { "name": "46th Ward Neighbors United", "logo": "img/endorsements/46th-ward-neighbors-united.png" },
+    { "name": "ONE People's Campaign", "logo": "img/endorsements/one-peoples-campaign.png" },
+    { "name": "Northside Action for Justice", "logo": "img/endorsements/northside-action-for-justice.png" },
+    { "name": "Sierra Club", "logo": "img/endorsements/sierra-club.png" },
+    { "name": "Sunrise Chicago", "logo": "img/endorsements/sunrise-chicago.png" },
+    { "name": "Better Streets Chicago Action Fund", "logo": "img/endorsements/better-streets-chicago.png" },
+    { "name": "Asian American Midwest Progressives", "logo": "img/endorsements/aamp.png" }
+  ]
+}

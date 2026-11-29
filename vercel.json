@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "outputDirectory": "public",
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/donate", "destination": "https://secure.actblue.com/donate/neighbors-for-angela-clay", "permanent": false },
+    { "source": "/home-2/meet-angela/:rest*", "destination": "/meet-angela", "permanent": true },
+    { "source": "/home-2/angela-priorities/:rest*", "destination": "/priorities", "permanent": true },
+    { "source": "/home-2/neighborhood-wins/:rest*", "destination": "/neighborhood-wins", "permanent": true },
+    { "source": "/home-2/:rest*", "destination": "/meet-angela", "permanent": true },
+    { "source": "/events/:rest+", "destination": "/events", "permanent": true },
+    { "source": "/event/:rest*", "destination": "/events", "permanent": true }
+  ]
+}

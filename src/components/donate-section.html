@@ -1,0 +1,16 @@
+<section class="donate" aria-labelledby="donate-title">
+  <div class="wrap donate-inner">
+    <img class="donate-photo" src="img/donate-rally.jpg" alt="Angela Clay speaking into a microphone and pointing to the crowd at a campaign event" loading="lazy">
+    <div class="donate-copy">
+      <h2 id="donate-title">Donate to Our Campaign</h2>
+      <p>Angela is running a grassroots campaign and does not take money from billionaires or corporations.</p>
+      <p>We rely on your contributions to ensure we can continue fighting for a 46th Ward where everyone can afford to stay, we all feel welcome, and everyone has a voice in what happens on their block. Every contribution helps us remain powered by the people!</p>
+      <ul class="amounts">
+        {{#each site.donateAmounts}}
+        <li><a class="amount" href="{{site.donateUrl}}?amount={{amount}}">${{amount}}</a></li>
+        {{/each}}
+      </ul>
+      <a class="btn btn-yellow" href="{{site.donateUrl}}">Donate</a>
+    </div>
+  </div>
+</section>

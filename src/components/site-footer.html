@@ -1,0 +1,28 @@
+<footer>
+  <include src="donate-section" />
+  <div class="footer-bar">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a href="./" class="footer-logo"><img src="img/logo-yellow.png" alt="Angela Clay 46, home"></a>
+        <ul class="social">
+          {{#each site.social}}
+          <li><a href="{{url}}" target="_blank" rel="noopener" aria-label="{{label}} (opens in a new tab)"><img src="img/icons/{{icon}}.svg" alt="" width="28" height="28"></a></li>
+          {{/each}}
+        </ul>
+      </div>
+      <nav class="footer-cols" aria-label="Footer">
+        {{#each site.footerColumns}}
+        <div class="footer-col">
+          <h2>{{label}}</h2>
+          <ul>
+            {{#each links}}
+            <li><a href="{{href}}">{{label}}</a></li>
+            {{/each}}
+          </ul>
+        </div>
+        {{/each}}
+      </nav>
+      <p class="copyright">{{site.copyright}}</p>
+    </div>
+  </div>
+</footer>

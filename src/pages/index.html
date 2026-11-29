@@ -1,0 +1,39 @@
+<include src="layout" structured>
+  <section class="hero">
+    <img class="hero-photo" src="img/hero-angela.jpg" alt="Alderwoman Angela Clay smiling on a tree-lined Uptown sidewalk">
+    <div class="wrap hero-inner">
+      <div class="hero-card">
+        <h1>Neighbors for <span>Angela Clay</span></h1>
+        <div class="hero-actions">
+          <a class="btn btn-blue" href="{{site.donateUrl}}">Donate</a>
+          <a class="btn btn-outline" href="volunteer">Get Involved</a>
+        </div>
+        <p class="hero-tag">Powered by the people</p>
+      </div>
+    </div>
+  </section>
+
+  <p class="lede wrap">Four years ago, we started a journey in the 46th Ward that is for the people, powered by the people. Let's continue building together.</p>
+
+  <include src="split" image="rooted-seniors.jpg" alt="Angela Clay speaking with a microphone to a room of seated neighbors" pos="50% 30%">
+    <h2>Rooted in the 46th Ward</h2>
+    <p>I grew up in the 46th Ward where I learned about the power of community organizing and what can be accomplished when people come together to advocate for equity and justice. It has been an honor to serve as Alderwoman to this community that I love and to see our vision for the ward start to come to life. I am so proud of <a href="neighborhood-wins">all that we have accomplished together</a> – protecting and expanding affordable housing, pouring into our infrastructure to create safer, more accessible streets and sidewalks, and building a Sustainable Community School Village – and there is still so much more to do.</p>
+    <p class="links"><a class="btn btn-outline" href="meet-angela">Meet Angela</a> <a class="btn btn-outline" href="neighborhood-wins">Neighborhood Wins</a></p>
+  </include>
+
+  <include src="split" image="volunteers-signs.jpg" alt="A large group of volunteers holding Angela Clay campaign signs" pos="50% 85%" reverse id="join">
+    <h2>Join Our Movement</h2>
+    <script>var _ctct_m = "1e202c72112b243d75b8e8942e51c4f0";</script>
+    <script id="signupScript" src="https://static.ctctcdn.com/js/signup-form-widget/current/signup-form-widget.min.js" async defer></script>
+    <div class="ctct-inline-form" data-form-id="9819da39-768d-4e21-b151-a255dd3925c8"></div>
+  </include>
+
+  <section class="logo-strip" aria-labelledby="endorsed-by">
+    <p class="logo-strip-label" id="endorsed-by">Proudly endorsed by</p>
+    <ul class="wrap">
+      {{#each site.endorsements}}
+      <li><a href="endorsements"><img src="{{logo}}" alt="{{name}}" loading="lazy"></a></li>
+      {{/each}}
+    </ul>
+  </section>
+</include>

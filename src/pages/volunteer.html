@@ -1,0 +1,18 @@
+<include src="layout" title="Volunteer" description="Whether you have one hour to give or can volunteer regularly, there is a place for you on Neighbors for Angela Clay.">
+  <include src="page-title" heading="Join Neighbors for Clay" image="volunteer-team.jpg" pos="50% 45%" />
+  <section class="wrap volunteer">
+    <div class="volunteer-intro">
+      <p class="intro">Four years ago, we started a movement powered by neighbors who believed in a stronger, safer, more connected 46th Ward. Together, we have made progress—but the work is not finished. We need neighbors like you to help us continue building a 46th Ward that is inclusive, affordable and welcoming for everyone. Whether you have one hour to give or can volunteer regularly, there is a place for you on Neighbors for Angela Clay.</p>
+    </div>
+    <div class="volunteer-ways">
+      <h2>Ways to Get Involved</h2>
+      <ul class="roles">
+        {{#each site.volunteerRoles}}
+        <li><include src="new-tab-link" href="{{site.volunteerFormUrl}}">{{label}}</include></li>
+        {{/each}}
+      </ul>
+      <p class="center"><include src="new-tab-link" class="btn btn-yellow" href="{{site.volunteerFormUrl}}">Sign up to volunteer!</include></p>
+    </div>
+    <p class="tagline">Neighbors for Angela Clay. Powered by the People.</p>
+  </section>
+</include>
