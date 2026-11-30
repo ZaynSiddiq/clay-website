@@ -750,8 +750,7 @@ main:focus {
   }
 }
 
-/* Home signup form (Constant Contact embed). Its stylesheet loads after
-   ours, so these overrides need the #join prefix and !important. */
+/* Home signup form (the Constant Contact embed). */
 
 #join .split-copy {
   justify-self: center;
@@ -852,7 +851,7 @@ main:focus {
   color: var(--blue) !important;
 }
 
-/* Meet Angela */
+/* Meet Angela page*/
 
 .story {
   display: grid;
@@ -887,7 +886,7 @@ main:focus {
   border-radius: var(--radius);
 }
 
-/* Whole photo on a yellow panel instead of a full-bleed crop */
+/* yellow one*/
 #family .split-photo {
   display: flex;
   align-items: center;
@@ -927,7 +926,7 @@ main:focus {
   }
 }
 
-/* Accordion (Priorities, Neighborhood Wins) */
+/* Accordion drawers */
 
 .accordion {
   display: grid;
@@ -1186,6 +1185,12 @@ main:focus {
   margin-bottom: 0;
 }
 
+.volunteer-ways .btn {
+  width: 100%;
+  padding: 18px 24px;
+  font-size: 19px;
+}
+
 /* The default white hover would disappear on this white background */
 .volunteer-ways .btn-yellow:hover {
   background: var(--blue);
@@ -1201,22 +1206,16 @@ main:focus {
   list-style: none;
 }
 
-.roles a {
+.roles li {
   display: flex;
   align-items: center;
   justify-content: center;
-  height: 100%;
   padding: 20px;
   border: 2px solid var(--blue);
   border-radius: var(--radius);
+  color: var(--blue);
   font-weight: 700;
   text-align: center;
-  text-decoration: none;
-}
-
-.roles a:hover {
-  background: var(--blue);
-  color: var(--white);
 }
 
 .tagline {
@@ -1234,7 +1233,7 @@ main:focus {
     gap: 32px;
   }
 
-  .roles a {
+  .roles li {
     padding: 16px 8px;
   }
 }
