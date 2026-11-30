@@ -874,7 +874,7 @@ main:focus {
 
 .photo-pair {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -1328,8 +1328,8 @@ main:focus {
 
 .footer-inner {
   display: grid;
-  grid-template-columns: 1fr auto;
-  gap: 32px 64px;
+  grid-template-columns: auto 1fr;
+  gap: 32px 120px;
   align-items: start;
 }
 
